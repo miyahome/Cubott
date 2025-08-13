@@ -1,0 +1,38 @@
+
+
+
+I donot need stock value, this is just for my inventory management
+There will be many different parts in the inventory with different part_number
+Also i have requested for below roles and dashboards. You gave me only admin,operator and technician
+Also I need one static page for customer to submit the request with below details
+Thank you concontacting adwitha agros please choose the below options
+1. Oilchange/Service
+2. Vehicle breakdown
+3. Warranty claim
+4. Other
+ under Oilchange/Service
+1. Please enter your name
+2. Please enter your vehicle chasis number (10digit)(need option to add photo of chasis number, if he is not able to )
+3. Please enter your vehicle current location
+4. Please enter your alternate contact number
+5. Describe the issue.Add photo or video the issue
+under Vehicle breakdown
+1. Please enter your name
+2. Please enter your vehicle chasis number (10digit)(need option to add photo of chasis number)
+3. Please enter your vehicle current location
+4. Please enter your alternate contact number
+5. Describe the issue.Add photo or video the issue
+under Warranty claim
+1. Please enter your name
+2. Please enter your vehicle chasis number (10digit)(need option to add photo of chasis number)
+3. Please enter your alternate contact number
+4. Describe the issue.Add photo or video the issue
+under Other
+1. Please enter your name
+2. Please enter your vehicle chasis number (10digit)(need option to add photo of chasis number)
+3. Please enter your alternate contact number
+4. Describe the issue.Add photo or video the issue
+
+Once the customer sends the details, the app should  create a new entry in the database with the details provided by the customer. and generate a unique ticket number for the request.
+For every service request type the appshould check the warranty status of the vehicle using the database that we have and add the warranty status column in the service request table
+In the customer tabe i need vehicle details(each customer might own multiple vehicles but chasis num of each vehicle is unique, so we have to take chasis number as our primary for each service request

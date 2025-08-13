@@ -1,0 +1,215 @@
+employee_skill_evaluation:
+  date: "2025-03-13"
+  skill_levels:
+    - Expert
+    - Moderate
+    - Training
+    - Cannot
+  employees:
+    - name: Pushpa
+      date_of_joining: 2022-08-08
+      total_experience: "2Y - 7M - 5D"
+      can_load_unload_machine: Expert
+      can_harvest_machine: Expert
+      skills:
+        cutter_bar_section: Expert
+        feeder_bar_section: Expert
+        threshing_section: Expert
+        sieve_box_and_augers: Expert
+        grain_tank_and_augers: Expert
+        chassis_section: Expert
+        lubricants_oils: Expert
+        engine_section: Expert
+        others: Expert
+
+    - name: Mani
+      date_of_joining: 2022-09-14
+      total_experience: "2Y - 5M - 29D"
+      can_load_unload_machine: Expert
+      can_harvest_machine: Moderate
+      skills:
+        cutter_bar_section: Moderate
+        feeder_bar_section: Expert
+        threshing_section: Expert
+        sieve_box_and_augers: Expert
+        grain_tank_and_augers: Expert
+        chassis_section: Expert
+        lubricants_oils: Expert
+        engine_section: Expert
+        others: Expert
+
+    - name: Venky
+      date_of_joining: 2024-01-24
+      total_experience: "1Y - 1M - 17D"
+      can_load_unload_machine: Expert
+      can_harvest_machine: Training
+      skills:
+        cutter_bar_section: Training
+        feeder_bar_section: Moderate
+        threshing_section: Moderate
+        sieve_box_and_augers: Moderate
+        grain_tank_and_augers: Moderate
+        chassis_section: Moderate
+        lubricants_oils: Moderate
+        engine_section: Cannot
+        others: Training
+
+    - name: Mahesh
+      date_of_joining: 2024-11-01
+      total_experience: "4M - 12D"
+      can_load_unload_machine: Moderate
+      can_harvest_machine: Cannot
+      skills:
+        cutter_bar_section: Moderate
+        feeder_bar_section: Training
+        threshing_section: Training
+        sieve_box_and_augers: Training
+        grain_tank_and_augers: Training
+        chassis_section: Training
+        lubricants_oils: Cannot
+        engine_section: Training
+        others: Training
+
+    - name: Santosh
+      date_of_joining: 2024-11-06
+      total_experience: "4M - 7D"
+      can_load_unload_machine: Training
+      can_harvest_machine: Cannot
+      skills:
+        cutter_bar_section: Training
+        feeder_bar_section: Training
+        threshing_section: Training
+        sieve_box_and_augers: Training
+        grain_tank_and_augers: Training
+        chassis_section: Training
+        lubricants_oils: Cannot
+        engine_section: Training
+        others: Training
+
+    - name: Phani
+      date_of_joining: 2024-09-19
+      total_experience: "5M - 22D"
+      can_load_unload_machine: Training
+      can_harvest_machine: Cannot
+      skills:
+        cutter_bar_section: Moderate
+        feeder_bar_section: Moderate
+        threshing_section: Moderate
+        sieve_box_and_augers: Moderate
+        grain_tank_and_augers: Moderate
+        chassis_section: Moderate
+        lubricants_oils: Cannot
+        engine_section: Cannot
+        others: Training
+
+    - name: Raju
+      date_of_joining: 2024-11-06
+      total_experience: "2M - 7D"
+      can_load_unload_machine: Training
+      can_harvest_machine: Cannot
+      skills:
+        cutter_bar_section: Training
+        feeder_bar_section: Training
+        threshing_section: Training
+        sieve_box_and_augers: Training
+        grain_tank_and_augers: Training
+        chassis_section: Training
+        lubricants_oils: Training
+        engine_section: Training
+        others: Training
+
+    - name: Chitti Babu
+      date_of_joining: 2024-09-02
+      total_experience: "6M - 11D"
+      can_load_unload_machine: Training
+      can_harvest_machine: Cannot
+      skills:
+        cutter_bar_section: Training
+        feeder_bar_section: Training
+        threshing_section: Training
+        sieve_box_and_augers: Training
+        grain_tank_and_augers: Training
+        chassis_section: Training
+        lubricants_oils: Training
+        engine_section: Cannot
+        others: Cannot
+
+    - name: Laxman Rao
+      date_of_joining: 2022-11-09
+      total_experience: "2Y - 4D"
+      can_load_unload_machine: Cannot
+      can_harvest_machine: Cannot
+      skills:
+        cutter_bar_section: Training
+        feeder_bar_section: Training
+        threshing_section: Training
+        sieve_box_and_augers: Training
+        grain_tank_and_augers: Training
+        chassis_section: Training
+        lubricants_oils: Training
+        engine_section: Cannot
+        others: Cannot
+
+    - name: Mani (Welder)
+      date_of_joining: 2024-07-01
+      total_experience: "8M - 12D"
+      can_load_unload_machine: Training
+      can_harvest_machine: Cannot
+      skills:
+        cutter_bar_section: Training
+        feeder_bar_section: Training
+        threshing_section: Training
+        sieve_box_and_augers: Expert
+        grain_tank_and_augers: Expert
+        chassis_section: Expert
+        lubricants_oils: Expert
+        engine_section: Moderate
+        others: Moderate
+
+    - name: Prakash
+      date_of_joining: 2024-11-06
+      total_experience: "4M - 7D"
+      can_load_unload_machine: Training
+      can_harvest_machine: Cannot
+      skills:
+        cutter_bar_section: Cannot
+        feeder_bar_section: Cannot
+        threshing_section: Cannot
+        sieve_box_and_augers: Expert
+        grain_tank_and_augers: Expert
+        chassis_section: Expert
+        lubricants_oils: Expert
+        engine_section: Cannot
+        others: Training
+
+    - name: Ramchandra
+      date_of_joining: 2015-02-01
+      total_experience: "11Y - 13D"
+      can_load_unload_machine: Expert
+      can_harvest_machine: Expert
+      skills:
+        cutter_bar_section: Expert
+        feeder_bar_section: Expert
+        threshing_section: Expert
+        sieve_box_and_augers: Expert
+        grain_tank_and_augers: Expert
+        chassis_section: Expert
+        lubricants_oils: Expert
+        engine_section: Expert
+        others: Moderate
+
+    - name: N V Prasad
+      date_of_joining: 2025-03-09
+      total_experience: "4D"
+      can_load_unload_machine: Training
+      can_harvest_machine: Cannot
+      skills:
+        cutter_bar_section: Training
+        feeder_bar_section: Training
+        threshing_section: Training
+        sieve_box_and_augers: Training
+        grain_tank_and_augers: Training
+        chassis_section: Training
+        lubricants_oils: Training
+        engine_section: Training
+        others: Training

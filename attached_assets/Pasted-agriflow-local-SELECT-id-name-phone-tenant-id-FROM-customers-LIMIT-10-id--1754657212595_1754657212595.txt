@@ -1,0 +1,52 @@
+agriflow_local=# SELECT id, name, phone, tenant_id FROM customers LIMIT 10;
+                  id                  |  name  |   phone    |              tenant_id
+--------------------------------------+--------+------------+--------------------------------------
+ f7d4bb7c-ac1c-4c84-b7bc-870c22a6ac8b | test1  | 1234567890 | 80f5a500-4734-497d-b5e1-f159eb1d736d
+ cc24e67d-0188-468f-baf5-081d4778a7bb | Test1  | 1234567891 | 208f1008-cfc1-42b3-833b-79ebccefdf54
+ 5872f102-233a-4630-a1aa-f840cbd5c8c5 | Aparna | 1234567894 | 80f5a500-4734-497d-b5e1-f159eb1d736d
+(3 rows)
+
+
+agriflow_local=# SELECT chassis_number, customer_id, tenant_id FROM vehicles LIMIT 10;
+ chassis_number |             customer_id              |              tenant_id
+----------------+--------------------------------------+--------------------------------------
+ WDH1234567890  | f7d4bb7c-ac1c-4c84-b7bc-870c22a6ac8b | 80f5a500-4734-497d-b5e1-f159eb1d736d
+ WDH1234567893  | cc24e67d-0188-468f-baf5-081d4778a7bb | 208f1008-cfc1-42b3-833b-79ebccefdf54
+ WDH1234567888  | 5872f102-233a-4630-a1aa-f840cbd5c8c5 | 80f5a500-4734-497d-b5e1-f159eb1d736d
+(3 rows)
+
+
+agriflow_local=# -- Check tenant IDs in customers
+agriflow_local=# SELECT DISTINCT tenant_id FROM customers;
+              tenant_id
+--------------------------------------
+ 80f5a500-4734-497d-b5e1-f159eb1d736d
+ 208f1008-cfc1-42b3-833b-79ebccefdf54
+(2 rows)
+
+
+agriflow_local=# -- Check tenant IDs in vehicles
+agriflow_local=# SELECT DISTINCT tenant_id FROM vehicles;
+              tenant_id
+--------------------------------------
+ 80f5a500-4734-497d-b5e1-f159eb1d736d
+ 208f1008-cfc1-42b3-833b-79ebccefdf54
+(2 rows)
+
+
+agriflow_local=# -- Check the specific chassis we've been testing
+agriflow_local=# SELECT
+agriflow_local-#     v.chassis_number,
+agriflow_local-#     v.tenant_id as vehicle_tenant,
+agriflow_local-#     c.name,
+agriflow_local-#     c.tenant_id as customer_tenant
+agriflow_local-# FROM vehicles v
+agriflow_local-# LEFT JOIN customers c ON v.customer_id = c.id
+agriflow_local-# WHERE v.chassis_number = 'WDH1234567890';
+ chassis_number |            vehicle_tenant            | name  |           customer_tenant
+----------------+--------------------------------------+-------+--------------------------------------
+ WDH1234567890  | 80f5a500-4734-497d-b5e1-f159eb1d736d | test1 | 80f5a500-4734-497d-b5e1-f159eb1d736d
+(1 row)
+
+
+agriflow_local=#

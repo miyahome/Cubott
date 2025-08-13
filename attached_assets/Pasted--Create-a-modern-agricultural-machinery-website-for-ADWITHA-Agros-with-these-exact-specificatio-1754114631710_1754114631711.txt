@@ -1,0 +1,78 @@
+
+**Create a modern agricultural machinery website for "ADWITHA Agros" with these exact specifications:**
+
+**Brand & Target Audience:**
+- Company: Adwitha Agros  
+- Tagline: "Quality You Can Trust"
+- Target: Farmers and agricultural distributors in rural areas
+- Tone: Professional, reliable, premium quality
+
+**Visual Design System:**
+- Color palette: Natural agricultural theme with golden (#D4AF37), forest green (#228B22), earth brown (#8B4513), and sky blue accents
+- Typography: Clean, modern sans-serif fonts
+- Style: Modern glassmorphism effects with backdrop blur and transparency
+- Responsive design for all devices
+
+**Website Structure & Pages:**
+
+1. **Home Page:**
+   - Full-screen hero section with background image of white-and-red combine harvester in golden wheat field at sunset
+   - Overlay gradient and glassmorphism effects
+   - Hero content: Badge "Premium Agricultural Machinery", main heading "ADWITHA Agos" with golden subtitle "Quality You Can Trust"
+   - Subtitle: "Experience premium harvesting technology designed for modern farmers. Boost your productivity with our reliable, efficient, and innovative agricultural machinery."
+   - Two CTA buttons: "Request a Demo" (primary golden button) and "Watch Video" (outline button with play icon)
+   - Three feature cards with glass effect: "Premium Quality", "Fast Delivery", "24/7 Support"
+   - Animated scroll indicator at bottom
+
+2. **Products Page:**
+   - Showcase different harvesting machines with specifications
+   - Product cards with hover effects
+   - Technical details and benefits for each machine
+
+3. **Service & Support Page:**
+   - After-sales service information
+   - Spare parts availability
+   - Technician support details
+   - Contact information for support
+
+4. **About Us Page:**
+   - Company mission and values
+   - Experience in agricultural machinery
+   - Team and expertise information
+
+5. **Contact Page:**
+   - Prominent phone number, WhatsApp, and email
+   - Contact form
+   - Location/service areas
+   - Easy-to-use layout for farmers
+	Contact info :
+	Ph : 8567892333 / 8567892444
+	Address : Adwitha Agros , Near Bharateya vidya bhavan school,nallajerla road,peddatadepalli,Tadepalligudem,Andhra Pradesh.
+
+**Navigation:**
+- Clean header with logo and horizontal menu
+- Mobile-responsive hamburger menu
+- Smooth transitions and hover effects
+
+**Key Design Elements:**
+- Glass-morphism cards with white/10 background and backdrop blur
+- Golden accent color for highlights and CTAs
+- Subtle animations (fade-in-up effects)
+- Professional iconography (Shield, Truck, etc.)
+- Scroll animations and smooth transitions
+
+**Technical Requirements:**
+- Built with React, TypeScript, and Tailwind CSS
+- Responsive design
+- Modern component architecture
+- Smooth animations and hover effects
+- Fast loading and optimized images
+
+**Call-to-Action Strategy:**
+- Prominent "Request a Demo" and "Call Now" buttons
+- WhatsApp integration for easy farmer contact
+- Multiple contact touchpoints throughout the site
+
+
+Make it look authentic, premium, and trustworthy - avoiding any cheap or fake appearance. The design should convey reliability and quality that farmers can trust.
+

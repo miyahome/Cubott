@@ -1,0 +1,52 @@
+job_card:
+  job_card_no: 472
+  date: 2025-07-26
+  prepared_by: "Supervisor name has to come here"
+  technician: "Technician name should come here"
+
+  customer_details:
+    name: Need to retrieve from SR
+    village: from our database 
+    phone: from database
+    last_service_date: from database
+
+  machine_details:
+    engine_no: from database
+    chassis_no: from database
+    track_no: "Need to be filled in job sheet"
+    battery_no: from database
+    meter_reading: from SR
+    meter_seal_available: Need to be filled in job sheet
+    fuel_tank_level: "Need to be filled in job sheet"
+    side_doors_hand_over: Need to be filled in job sheet
+    tool_box_hand_over: Need to be filled in job sheet
+    hp: Need to be filled in job sheet
+
+  service:
+    type_of_service: "Need to be filled in job sheet"
+    type_of_maintenance: "from SR"
+    video_taken: Need to be filled in job sheet
+
+  complaints_reported:
+    cutter_bar_section: "Need to be filled in job sheet"
+    feeder_box_section: "Need to be filled in job sheet"
+    threshing_section: "Need to be filled in job sheet"
+    sieve_box_and_augers: "Need to be filled in job sheet"
+    grain_tank_and_augers: "Need to be filled in job sheet"
+    chassis_section: "Need to be filled in job sheet"
+    engine_section: Need to be filled in job sheet
+    body_parts: Need to be filled in job sheet
+    others: "Need to be filled in job sheet"
+
+  terms_conditions:
+    - Work authorized by customer with own cost for additional spares/materials
+    - No responsibility for damages due to natural causes or unforeseen risks
+    - Estimates may vary depending on job
+    - Welding, machining, etc. not included in estimate
+    - Advance payment required for major parts
+    - Delivery only after full payment
+    - Rs 500/day applicable if vehicle is not picked up after 2 free days post-service completion
+
+  signatures:
+    job_card_maker: Supervisor name
+    customer_signature: "from database"

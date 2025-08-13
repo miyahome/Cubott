@@ -1,0 +1,98 @@
+PS C:\Users\satv1214\Downloads\SaaSreplit\SaaSreplit> .\start-local.bat
+Starting AgriFlow Local Development Server...
+
+Running local setup...
+🚀 AgriFlow Local Setup Starting...
+
+✓ Node.js version: v22.17.1
+✓ Uploads directory exists
+✓ .env file exists
+✓ Dependencies already installed
+
+🎉 Local setup completed!
+
+Next steps:
+1. Make sure PostgreSQL is running on your laptop
+2. Create a database named "agriflow_local"
+3. Update .env with your database credentials
+4. Run: npm run db:push
+5. Run: npm run seed
+6. Run: npm run dev
+
+The app will be available at: http://localhost:5000
+
+Setting up database...
+No config path provided, using default 'drizzle.config.ts'
+Reading config file 'C:\Users\satv1214\Downloads\SaaSreplit\SaaSreplit\drizzle.config.ts'
+Using 'pg' driver for database querying
+[✓] Pulling schema from database...
+[✓] Changes applied
+
+Creating system admin user...
+
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'dotenv' imported from C:\Users\satv1214\Downloads\SaaSreplit\SaaSreplit\server\db.ts
+    at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+    at packageResolve (node:internal/modules/esm/resolve:768:81)
+    at moduleResolve (node:internal/modules/esm/resolve:854:18)
+    at defaultResolve (node:internal/modules/esm/resolve:984:11)
+    at nextResolve (node:internal/modules/esm/hooks:748:28)
+    at resolveBase (file:///C:/Users/satv1214/Downloads/SaaSreplit/SaaSreplit/node_modules/tsx/dist/esm/index.mjs?1754653756375:2:3212)
+    at resolveDirectory (file:///C:/Users/satv1214/Downloads/SaaSreplit/SaaSreplit/node_modules/tsx/dist/esm/index.mjs?1754653756375:2:3584)
+    at resolveTsPaths (file:///C:/Users/satv1214/Downloads/SaaSreplit/SaaSreplit/node_modules/tsx/dist/esm/index.mjs?1754653756375:2:4073)
+    at async resolve (file:///C:/Users/satv1214/Downloads/SaaSreplit/SaaSreplit/node_modules/tsx/dist/esm/index.mjs?1754653756375:2:4441)
+    at async nextResolve (node:internal/modules/esm/hooks:748:22) {
+  code: 'ERR_MODULE_NOT_FOUND'
+}
+
+Node.js v22.17.1
+WARNING: System admin creation failed - continuing anyway...
+
+Adding sample data...
+
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'dotenv' imported from C:\Users\satv1214\Downloads\SaaSreplit\SaaSreplit\server\db.ts
+    at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+    at packageResolve (node:internal/modules/esm/resolve:768:81)
+    at moduleResolve (node:internal/modules/esm/resolve:854:18)
+    at defaultResolve (node:internal/modules/esm/resolve:984:11)
+    at nextResolve (node:internal/modules/esm/hooks:748:28)
+    at resolveBase (file:///C:/Users/satv1214/Downloads/SaaSreplit/SaaSreplit/node_modules/tsx/dist/esm/index.mjs?1754653757641:2:3212)
+    at resolveDirectory (file:///C:/Users/satv1214/Downloads/SaaSreplit/SaaSreplit/node_modules/tsx/dist/esm/index.mjs?1754653757641:2:3584)
+    at resolveTsPaths (file:///C:/Users/satv1214/Downloads/SaaSreplit/SaaSreplit/node_modules/tsx/dist/esm/index.mjs?1754653757641:2:4073)
+    at async resolve (file:///C:/Users/satv1214/Downloads/SaaSreplit/SaaSreplit/node_modules/tsx/dist/esm/index.mjs?1754653757641:2:4441)
+    at async nextResolve (node:internal/modules/esm/hooks:748:22) {
+  code: 'ERR_MODULE_NOT_FOUND'
+}
+
+Node.js v22.17.1
+WARNING: Sample data setup failed - continuing anyway...
+
+Starting the application...
+The app will be available at: http://localhost:5000
+Press Ctrl+C to stop the server
+
+
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'dotenv' imported from C:\Users\satv1214\Downloads\SaaSreplit\SaaSreplit\server\db.ts
+    at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+    at packageResolve (node:internal/modules/esm/resolve:768:81)
+    at moduleResolve (node:internal/modules/esm/resolve:854:18)
+    at defaultResolve (node:internal/modules/esm/resolve:984:11)
+    at nextResolve (node:internal/modules/esm/hooks:748:28)
+    at resolveBase (file:///C:/Users/satv1214/Downloads/SaaSreplit/SaaSreplit/node_modules/tsx/dist/esm/index.mjs?1754653758795:2:3212)
+    at resolveDirectory (file:///C:/Users/satv1214/Downloads/SaaSreplit/SaaSreplit/node_modules/tsx/dist/esm/index.mjs?1754653758795:2:3584)
+    at resolveTsPaths (file:///C:/Users/satv1214/Downloads/SaaSreplit/SaaSreplit/node_modules/tsx/dist/esm/index.mjs?1754653758795:2:4073)
+    at async resolve (file:///C:/Users/satv1214/Downloads/SaaSreplit/SaaSreplit/node_modules/tsx/dist/esm/index.mjs?1754653758795:2:4441)
+    at async nextResolve (node:internal/modules/esm/hooks:748:22) {
+  code: 'ERR_MODULE_NOT_FOUND'
+}
+
+Node.js v22.17.1
+Press any key to continue . . . 

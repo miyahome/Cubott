@@ -1,0 +1,74 @@
+Sending WhatsApp message to 123: 🚜 Welcome to AgriFlow Support!
+
+Is this for:
+
+1️⃣ Regular Service
+2️⃣ Breakdown/Emergency
+
+Please reply with 1 or 2.
+5:45:31 PM [express] GET /api/whatsapp/responses/123 200 in 0ms :: [{"message":"🚜 Welcome to AgriFl…
+Validating step 0 (serviceType) with input: "1"
+Step 0 validated successfully, moving to next step
+Moved to step 1 of 6
+Sending WhatsApp message to 123: 🏷️ Please provide your tractor's chassis number.
+It should start with "WDH" followed by 10 digits (e.g., WDH1234567890)
+5:45:38 PM [express] GET /api/whatsapp/responses/123 200 in 1ms :: [{"message":"🚜 Welcome to AgriFl…
+Validating step 1 (chassisNumber) with input: "WDH1234567893"
+Step 1 validated successfully, moving to next step
+Moved to step 2 of 6
+Sending WhatsApp message to 123: ⏱️ What is the current meter reading (hours) of your tractor?
+5:45:58 PM [express] GET /api/whatsapp/responses/123 200 in 0ms :: [{"message":"🚜 Welcome to AgriFl…
+Validating step 2 (kmsDriven) with input: "340"
+Step 2 validated successfully, moving to next step
+Moved to step 3 of 6
+Sending WhatsApp message to 123: 📞 Please provide an alternate contact number (if different from your WhatsApp number).
+
+Type "same" if no alternate number.
+5:46:07 PM [express] GET /api/whatsapp/responses/123 200 in 0ms :: [{"message":"🚜 Welcome to AgriFl…
+Validating step 3 (alternatePhone) with input: "same"
+Step 3 validated successfully, moving to next step
+Moved to step 4 of 6
+Sending WhatsApp message to 123: 📝 Please describe the problem or service needed in detail.
+
+Include:
+- Specific symptoms
+- When the problem started
+- Any unusual sounds or behaviors
+5:46:16 PM [express] GET /api/whatsapp/responses/123 200 in 0ms :: [{"message":"🚜 Welcome to AgriFl…
+Validating step 4 (description) with input: "Include:
+- Specific symptoms
+- When the problem started
+- Any unusual sounds or behaviors"
+Step 4 validated successfully, moving to next step
+Moved to step 5 of 6
+Sending WhatsApp message to 123: 📷 You can now send photos or videos of the problem (optional).
+
+Send images/videos or type "skip" to continue.
+5:46:35 PM [express] GET /api/whatsapp/responses/123 200 in 0ms :: [{"message":"🚜 Welcome to AgriFl…
+Validating step 5 (attachments) with input: "skip"
+Step 5 validated successfully, moving to next step
+Moved to step 6 of 6
+All steps completed, creating service request...
+Creating service request with data: {
+  "type": "service",
+  "chassisNumber": "WDH1234567893",
+  "kmsDriven": 340,
+  "alternatePhone": "",
+  "description": "Include:\n- Specific symptoms\n- When the problem started\n- Any unusual sounds or behaviors",
+  "attachments": "skip"
+}
+Calling storage.createCustomerServiceRequest with: {
+  "type": "service",
+  "chassisNumber": "WDH1234567893",
+  "alternatePhone": "",
+  "kmsDriven": 340,
+  "description": "Include:\n- Specific symptoms\n- When the problem started\n- Any unusual sounds or behaviors"
+}
+Error creating service request: Error: Vehicle with chassis number WDH1234567893 not found. Please ensure the vehicle is registered with a customer first.
+    at DatabaseStorage.createCustomerServiceRequest (C:\Users\satv1214\Downloads\SaaSreplit\SaaSreplit\server\storage.ts:395:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async completeServiceRequest (C:\Users\satv1214\Downloads\SaaSreplit\SaaSreplit\server\whatsappWebhook.ts:416:20)
+    at async processChatMessage (C:\Users\satv1214\Downloads\SaaSreplit\SaaSreplit\server\whatsappWebhook.ts:368:9)
+    at async <anonymous> (C:\Users\satv1214\Downloads\SaaSreplit\SaaSreplit\server\routes.ts:1991:19)
+Sending WhatsApp message to 123: ❌ Sorry, there was an error processing your request. Please try again or contact support directly.
+5:46:44 PM [express] GET /api/whatsapp/responses/123 200 in 0ms :: [{"message":"🚜 Welcome to AgriFl…

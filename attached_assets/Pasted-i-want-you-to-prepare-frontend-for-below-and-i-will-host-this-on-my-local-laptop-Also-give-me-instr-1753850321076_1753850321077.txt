@@ -1,0 +1,143 @@
+i want you to prepare frontend for below and i will host this on my local laptop. Also give me instructions on how to create backend using postgress as my db
+
+> You are an expert SaaS platform developer. Build a **multi-tenant SaaS web application** for managing service workflows in agricultural machinery businesses. This app must support **multiple dealers (tenants)** like Adwita Agros. Each dealer has their own set of customers, machines, technicians, inventory, and service request workflows.
+
+---
+
+### 🌐 Core SaaS Requirements
+
+1. **Multi-Tenant Architecture**
+
+   * Support **100+ dealers (tenants)** using the same application.
+   * Each dealer’s data must be isolated — no dealer can access another’s data.
+   * SaaS design must allow onboarding of new dealers with minimal setup.
+   * A global `tenants` table stores dealer-specific info: name, logo, domain/subdomain, contact, subscription info.
+
+2. **Authentication & Role Management**
+
+   * Each tenant manages their own users with 6 roles:
+
+     * Admin (full access)
+     * Operator (request management)
+     * Technician (task execution & logging)
+     * Manufacturer (approval only)
+     * Manufacturer Warehouse (part delivery tracking)
+     * Supervisor (job assignment & tracking)
+   * Role-based access must be enforced across all views and APIs.
+
+3. **Multi-Tenant Aware Data Model**
+
+   * Every relevant table should have a `tenant_id` foreign key (or schema isolation per tenant).
+   * Entities to be tenant-scoped:
+
+     * Users
+     * Customers
+     * Vehicles
+     * Service Requests
+     * Inventory ( Spare parts used in service and used spare parts are claimed from manufacturer or not)
+     * Technician 
+     * Technician Logs
+     * Manufacturer Approvals
+     * Feedback
+     * Media (photos/videos)
+
+---
+
+### 📦 Functional Modules
+
+#### 1. Dealer Onboarding & Tenant Management
+
+* Admin dashboard to create new dealers (tenants), assign subdomain or dealer code.
+* Default setup on creation:
+
+  * Create default roles & users
+  * Seed inventory or service categories
+
+#### 2. Customer Service Request Portal
+
+* Web-based form (WhatsApp integration later).
+* Request types: Oil Change, Breakdown, Warranty Claim, Other
+* Form captures:
+
+  * Name, chassis number (10-digit alpha numeric, photo upload) - if customer is not able to add chassis number app should read the number from photo
+  * current Location of the vehicle, alternate contact, issue description (photo/video)
+* Each submission generates a **unique ticket number**, stored with `tenant_id`.
+
+#### 3. Inventory Management (Tenant-specific)
+
+* Each dealer has a separate inventory store.
+* Track spare parts stock, issue logs, restock events, and parts used in service.
+
+#### 4. Workflow Engine
+
+* Service request flows:
+
+  * Warranty verification
+  * Manufacturer approval
+  * Technician assignment
+  * Part usage tracking
+  * Completion & feedback
+* WhatsApp/email updates to customers and technician notifications.
+* Allow approval of part replacements even **after service is performed**.
+
+#### 5. Technician Dashboard
+
+* View assigned requests
+* Log time
+* Upload resolution photos/videos
+* Mark request completed
+
+#### 6. Manufacturer & Warehouse Interfaces
+
+* Manufacturer approves/rejects claims
+* Warehouse logs spare part issuance and recipient (Adwita or customer)
+
+#### 7. Supervisor Module
+
+* Create and manage job sheets
+* Assign technicians
+* Track time logs and request completion
+
+---
+
+### 📊 Admin & Reporting Dashboards (Per Tenant)
+
+* View all requests: search by ticket, chassis, customer
+* Filter by request type/status/warranty
+* View technician activity (hours per ticket/week)
+* Track part usage history
+* Export/import CSV
+* Analytics: most frequent customers, part demand, technician efficiency
+
+---
+
+### 🧱 Suggested Tech Stack
+
+* **Frontend:** React.js + Tailwind (responsive UI for non-technical users)
+* **Backend:** Django or Node.js (Express/NestJS) with multi-tenancy support
+* **DB:** PostgreSQL (schema per tenant or row-level `tenant_id`)
+* **Auth:** JWT-based auth + role-based access
+* **Storage:** S3-compatible bucket for media uploads
+* **Future:** Integrate WhatsApp Business API
+
+---
+
+### 🚀 Additional SaaS Features (Future Scope)
+
+* Dealer-level billing/subscription (per machine/request or flat rate)
+* White-label branding per dealer
+* Dealer-specific subdomains (e.g., `dealer1.adwitacloud.com`)
+* Audit logs
+* Mobile app for technician use
+* Tenant-specific notification templates (email/WhatsApp)
+
+---
+
+**Note to AI agent:**
+Start with a Node.js monorepo setup with:
+
+* Multi-tenant base setup
+* User auth system with role separation
+* Admin UI to create new tenants
+* Per-tenant customer, vehicle, inventory, service request models
+* Basic UI in React for Operator and Technician views
